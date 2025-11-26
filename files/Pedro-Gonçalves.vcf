@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Pedro Gonçalves
+N:;Pedro Gonçalves;;;
+TITLE:CEO
+TEL;TYPE=CELL:+351912660408
+EMAIL;TYPE=INTERNET:pedro.goncalves@vipex.pt
+URL:https://vipex25.github.io/pedro-goncalves/
+item1.URL;type=pref:https://www.linkedin.com/in/pedrobrasgoncalves/
+item1.X-ABLabel:LinkedIn
+item2.URL;type=pref:https://www.vipex.pt/en/home
+item2.X-ABLabel:Website
+item3.URL;type=pref:https://maps.app.goo.gl/QeAVZR8oF2E2f2Xu5
+item3.X-ABLabel:Location
+END:VCARD
